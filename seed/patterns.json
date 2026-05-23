@@ -1,0 +1,146 @@
+[
+  {
+    "id": 1,
+    "slug": "arrays-hashing",
+    "name": "Arrays & Hashing",
+    "shortDesc": "The bread and butter — arrays, strings, hashmaps, frequency counting, prefix sums.",
+    "dsaPrepFile": "01-arrays-hashing.md",
+    "colorHex": "#06b6d4",
+    "displayOrder": 1
+  },
+  {
+    "id": 2,
+    "slug": "two-pointers",
+    "name": "Two Pointers",
+    "shortDesc": "Opposing or same-direction pointers turn O(n²) pair-search into O(n).",
+    "dsaPrepFile": "02-two-pointers.md",
+    "colorHex": "#22d3ee",
+    "displayOrder": 2
+  },
+  {
+    "id": 3,
+    "slug": "sliding-window",
+    "name": "Sliding Window",
+    "shortDesc": "Expand-shrink template for longest/shortest substring or subarray with property.",
+    "dsaPrepFile": "03-sliding-window.md",
+    "colorHex": "#3b82f6",
+    "displayOrder": 3
+  },
+  {
+    "id": 4,
+    "slug": "stack",
+    "name": "Stack",
+    "shortDesc": "LIFO + monotonic stack — next greater/smaller, parsing, histogram problems.",
+    "dsaPrepFile": "04-stack.md",
+    "colorHex": "#8b5cf6",
+    "displayOrder": 4
+  },
+  {
+    "id": 5,
+    "slug": "binary-search",
+    "name": "Binary Search",
+    "shortDesc": "Halve search space. Master one template — including search-on-answer.",
+    "dsaPrepFile": "05-binary-search.md",
+    "colorHex": "#a855f7",
+    "displayOrder": 5
+  },
+  {
+    "id": 6,
+    "slug": "linked-list",
+    "name": "Linked List",
+    "shortDesc": "Dummy head, fast/slow pointers, reversal, in-place rearrangement, LRU.",
+    "dsaPrepFile": "06-linked-list.md",
+    "colorHex": "#d946ef",
+    "displayOrder": 6
+  },
+  {
+    "id": 7,
+    "slug": "trees",
+    "name": "Trees",
+    "shortDesc": "Recursion + traversals. BST, BFS, postorder reductions, local+global tracking.",
+    "dsaPrepFile": "07-trees.md",
+    "colorHex": "#ec4899",
+    "displayOrder": 7
+  },
+  {
+    "id": 8,
+    "slug": "tries",
+    "name": "Tries",
+    "shortDesc": "Prefix tree for autocomplete, dictionary, word-search-on-grid problems.",
+    "dsaPrepFile": "08-tries.md",
+    "colorHex": "#f43f5e",
+    "displayOrder": 8
+  },
+  {
+    "id": 9,
+    "slug": "heaps",
+    "name": "Heaps & Priority Queues",
+    "shortDesc": "Top K, two heaps for medians, k-way merge, scheduling.",
+    "dsaPrepFile": "09-heaps.md",
+    "colorHex": "#f97316",
+    "displayOrder": 9
+  },
+  {
+    "id": 10,
+    "slug": "backtracking",
+    "name": "Backtracking",
+    "shortDesc": "Recursion with undo. Subsets, permutations, combinations, N-Queens.",
+    "dsaPrepFile": "10-backtracking.md",
+    "colorHex": "#f59e0b",
+    "displayOrder": 10
+  },
+  {
+    "id": 11,
+    "slug": "graphs",
+    "name": "Graphs",
+    "shortDesc": "BFS, DFS, islands, topological sort, cycle detection.",
+    "dsaPrepFile": "11-graphs.md",
+    "colorHex": "#eab308",
+    "displayOrder": 11
+  },
+  {
+    "id": 12,
+    "slug": "advanced-graphs",
+    "name": "Advanced Graphs",
+    "shortDesc": "Dijkstra, Bellman-Ford, Union-Find, MST.",
+    "dsaPrepFile": "12-advanced-graphs.md",
+    "colorHex": "#84cc16",
+    "displayOrder": 12
+  },
+  {
+    "id": 13,
+    "slug": "dp-1d",
+    "name": "Dynamic Programming (1D)",
+    "shortDesc": "Fibonacci-style, House Robber, Coin Change, LIS, Word Break.",
+    "dsaPrepFile": "13-dp-1d.md",
+    "colorHex": "#22c55e",
+    "displayOrder": 13
+  },
+  {
+    "id": 14,
+    "slug": "dp-2d",
+    "name": "Dynamic Programming (2D)",
+    "shortDesc": "Grid DP, knapsack, LCS, edit distance, interval DP.",
+    "dsaPrepFile": "14-dp-2d.md",
+    "colorHex": "#10b981",
+    "displayOrder": 14
+  },
+  {
+    "id": 15,
+    "slug": "greedy-intervals",
+    "name": "Greedy & Intervals",
+    "shortDesc": "Local-optimal proofs, jump game, interval scheduling/merging.",
+    "dsaPrepFile": "15-greedy-intervals.md",
+    "colorHex": "#14b8a6",
+    "displayOrder": 15
+  },
+  {
+    "id": 16,
+    "slug": "bit-manipulation",
+    "name": "Bit Manipulation",
+    "shortDesc": "XOR tricks, bitmask DP, popcount, common idioms.",
+    "dsaPrepFile": "16-bit-manipulation.md",
+    "colorHex": "#0ea5e9",
+    "displayOrder": 16
+  }
+]

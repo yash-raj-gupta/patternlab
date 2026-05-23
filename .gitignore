@@ -1,0 +1,14 @@
+node_modules
+.next
+.env
+.env.local
+.env.production
+*.log
+.DS_Store
+.vercel
+next-env.d.ts
+.turbo
+drizzle/migrations/meta
+
+# clerk configuration (can include secrets)
+/.clerk/
